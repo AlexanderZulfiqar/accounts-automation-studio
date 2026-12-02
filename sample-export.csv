@@ -1,0 +1,4 @@
+reference,store,supplier,date,description,amount
+INV-101,Riverbend Auto,Northstar,2026-10-01,Parts invoice,1260.00
+INV-102,Riverbend Auto,Harbour,2026-10-02,Service invoice,540.00
+CR-103,Riverbend Auto,Northstar,2026-10-03,Returned parts,-120.00

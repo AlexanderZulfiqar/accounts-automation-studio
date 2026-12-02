@@ -1,0 +1,5 @@
+Riverbend Auto | Fictional October 2026 statement | AUD
+INV-101 | Parts invoice | 2026-11-30 | 1,260.00
+INV-102 | Service invoice | 2026-11-16 | 540.00
+CR-103 | Returned parts | 2026-12-02 | -120.00
+Statement total: 1,680.00 | Held: 0.00
