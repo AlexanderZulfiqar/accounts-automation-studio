@@ -1,8 +1,20 @@
-# X2 Finance Studio | Customer statement automation
+# Accounts Automation Studio
 
 A portfolio case study by Alexander Zulfiqar, Sydney, Australia.
 
-I built a tool with ChatGPT to automate repetitive steps in monthly customer statement preparation. I translated supplier payment terms and exceptions into rules and compared the generated statements with my manual work. Preparation time fell from 10–15 minutes to 2 minutes or less per statement across 90–100 monthly statements.
+I built a set of tools with ChatGPT that automate the repetitive month-end accounts work in an X2-based finance operation: statements, supplier rebates and credit control. The design principle throughout: the system prepares and checks, a person reviews and sends — nothing posts or emails automatically.
+
+## The three workflows
+
+**Statements** — Customer statements generated from an X2 export using a saved supplier rule book (payment terms and exceptions per supplier), with anything unusual held for review before it goes out. Supplier statements are matched against X2 purchases to build the remittance advice.
+
+**Rebates** — Monthly and quarterly supplier rebate calculations, checked against each supplier's terms, each producing a credit ready to upload to X2.
+
+**Credit control** — The aged trial balance turned into a worklist: balances, overdue amounts, credit limits, risk ratings and follow-ups, so chasing is systematic instead of ad hoc.
+
+## The result
+
+Customer statement preparation fell from 10–15 minutes to 2 minutes or less per statement, across 90–100 monthly statements.
 
 ## Run the fictional demonstration
 
