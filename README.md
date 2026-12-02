@@ -1,4 +1,6 @@
 # Accounts Automation Studio
+### ▶ [Run the live demo](https://muse.ai/s/x2-finance-studio-live-demo-uxj78gx09gxextxk/oadfV9qzueCiU78-qnJ3efwFEGA63LThZhHCaWUWqsQ)
+*One click in your browser — nothing to install. Press Run and watch the customer statement build, checks and all.*
 
 A portfolio case study by Alexander Zulfiqar, Sydney, Australia.
 
